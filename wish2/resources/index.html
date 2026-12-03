@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>Вишлист</title>
+  <link rel="stylesheet" href="/app.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✦</span> Вишлист</a>
+      <nav id="navigation" aria-label="Основная навигация"></nav>
+    </div>
+  </header>
+  <main class="shell main" id="main">
+    <p class="loading" role="status">Загружаем…</p>
+  </main>
+  <footer class="footer shell">
+    <a class="brand brand-small" href="/"><span aria-hidden="true">✦</span> Вишлист</a>
+    <p id="connection" role="status" hidden></p>
+  </footer>
+  <div id="notifications" class="notifications" role="status" aria-live="polite"></div>
+  <dialog id="modal" aria-labelledby="modal-heading"></dialog>
+  <noscript><p class="shell">Для работы Вишлиста включите JavaScript.</p></noscript>
+</body>
+</html>

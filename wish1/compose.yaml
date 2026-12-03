@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: wishlist
+      POSTGRES_USER: wishlist
+      POSTGRES_PASSWORD: wishlist
+    ports:
+      - "127.0.0.1:5438:5432"
+    volumes:
+      - database:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "wishlist", "-d", "wishlist"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  database:

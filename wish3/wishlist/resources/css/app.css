@@ -1,0 +1,138 @@
+@import 'tailwindcss';
+
+@source '../js';
+
+@source not '../../src';
+@source not '../../storage';
+@source not '../../target';
+
+@theme {
+    --font-sans:
+        'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+}
+:root {
+    color: #262c29;
+    background: #f6f3eb;
+    font-family: 'Instrument Sans', system-ui, sans-serif;
+}
+header,
+main {
+    max-width: 62rem;
+    margin: auto;
+    padding: 1.6rem clamp(1rem, 5vw, 4rem);
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #c7cbc0;
+}
+header a {
+    font: 1.8rem Georgia;
+    color: #295242;
+    text-decoration: none;
+}
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+    overflow-wrap: anywhere;
+}
+h1 {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    line-height: 1.05;
+    margin: 1.3rem 0 2rem;
+}
+h2 {
+    font-size: 2rem;
+    margin: 2rem 0 1rem;
+}
+h3 {
+    font-size: 1.5rem;
+}
+section,
+form {
+    max-width: 30rem;
+}
+form,
+label,
+article {
+    display: grid;
+    gap: 0.45rem;
+}
+form {
+    gap: 1rem;
+    margin: 1rem 0;
+}
+label {
+    font-weight: 550;
+}
+input,
+textarea {
+    width: 100%;
+    background: #fffcf6;
+    border: 1px solid #929b92;
+    border-radius: 0.45rem;
+    padding: 0.65rem;
+    color: #222;
+}
+button,
+summary {
+    cursor: pointer;
+}
+button {
+    background: #285443;
+    color: white;
+    border-radius: 0.5rem;
+    padding: 0.65rem 1rem;
+    width: fit-content;
+}
+button:disabled {
+    opacity: 0.55;
+}
+.quiet {
+    background: transparent;
+    color: #365244;
+    text-decoration: underline;
+}
+details,
+.row {
+    display: block;
+    border-block-end: 1px solid #bac2b6;
+    padding: 1rem 0;
+}
+details > label {
+    margin-top: 1rem;
+}
+a {
+    text-decoration: underline;
+    color: #295642;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1rem;
+}
+article {
+    align-content: start;
+    background: #fffdf7;
+    border: 1px solid #cfd3c7;
+    border-radius: 0.65rem;
+    padding: 1rem;
+    overflow-wrap: anywhere;
+}
+article img {
+    width: 100%;
+    height: 10rem;
+    object-fit: contain;
+}
+p {
+    white-space: pre-line;
+}
+[role='status']:not(:empty) {
+    padding: 1rem;
+    background: #fff1d2;
+    border-radius: 0.45rem;
+}

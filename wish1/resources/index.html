@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Juno — списки желаний</title>
+  <link rel="stylesheet" href="/assets/app.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Juno, главная"><span class="brand-mark" aria-hidden="true">✦</span> Juno</a>
+      <nav id="account" class="account" aria-label="Аккаунт"></nav>
+    </div>
+  </header>
+  <main class="shell" id="app" tabindex="-1">
+    <p class="loading" role="status">Загружаем…</p>
+  </main>
+  <footer class="footer"><div class="shell"><span>Juno</span><span>Списки желаний</span></div></footer>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <dialog id="dialog" aria-labelledby="modal-heading">
+    <div class="dialog-body">
+      <button type="button" class="icon-button dialog-close" aria-label="Закрыть">×</button>
+      <h2 id="modal-heading"></h2>
+      <div id="modal-content"></div>
+    </div>
+  </dialog>
+  <noscript><p class="shell">Включите JavaScript, чтобы пользоваться списками Juno.</p></noscript>
+</body>
+</html>
